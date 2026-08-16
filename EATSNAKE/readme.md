@@ -44,7 +44,7 @@ cmake --build build --config Debug
 windeployqt .\bin\EATSnake.exe
 ```
 
-## 操作说明
+
 
 - 使用键盘 `↑`、`↓`、`←`、`→` 控制蛇移动方向。
 - 吃到红色食物得 10 分并增长一格。
