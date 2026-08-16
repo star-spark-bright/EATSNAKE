@@ -1,0 +1,71 @@
+2026-08-09 23:53:08,838 - aqt.helper - DEBUG - helper 17852 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/Updates.xml.sha256
+2026-08-09 23:53:14,341 - aqt.helper - DEBUG - helper 17284 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml.sha256
+2026-08-09 23:55:10,065 - aqt.main - INFO - installer 17272 aqtinstall(aqt) v3.3.0 on Python 3.12.10 [CPython MSC v.1943 64 bit (AMD64)]
+2026-08-09 23:55:10,066 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/Updates.xml.sha256
+2026-08-09 23:55:16,484 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:20,145 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:23,689 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:27,306 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:31,455 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:34,419 - aqt.helper - DEBUG - helper 17272 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/6103/mingw/Updates.xml.sha256
+2026-08-09 23:55:37,867 - aqt.archives - INFO - archives 17272 Found extension qtpdf
+2026-08-09 23:55:38,740 - aqt.helper - DEBUG - helper 17588 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-08-09 23:55:38,757 - aqt.helper - DEBUG - helper 9964 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-08-09 23:55:38,761 - aqt.helper - DEBUG - helper 8968 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-08-09 23:55:38,770 - aqt.helper - DEBUG - helper 13540 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-08-09 23:55:40,584 - aqt.helper - INFO - helper 17588 Downloading qtbase...
+2026-08-09 23:55:40,584 - aqt.installer - DEBUG - installer 17588 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:40,650 - aqt.helper - INFO - helper 8968 Downloading qtdeclarative...
+2026-08-09 23:55:40,650 - aqt.installer - DEBUG - installer 8968 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:40,971 - aqt.helper - INFO - helper 9964 Downloading qtsvg...
+2026-08-09 23:55:40,971 - aqt.installer - DEBUG - installer 9964 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:42,800 - aqt.helper - DEBUG - helper 17588 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:42,801 - aqt.helper - INFO - helper 17588 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:55:43,759 - aqt.helper - DEBUG - helper 8968 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtdeclarative-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:43,760 - aqt.helper - INFO - helper 8968 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:55:45,150 - aqt.helper - INFO - helper 13540 Downloading qttools...
+2026-08-09 23:55:45,150 - aqt.installer - DEBUG - installer 13540 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:51,956 - aqt.helper - DEBUG - helper 9964 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:55:51,956 - aqt.helper - INFO - helper 9964 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:55:56,418 - aqt.installer - INFO - installer 9964 Finished installation of qtsvg-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 17.66590580
+2026-08-09 23:55:56,432 - aqt.helper - DEBUG - helper 9964 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z.sha256
+2026-08-09 23:56:00,298 - aqt.helper - INFO - helper 9964 Downloading qttranslations...
+2026-08-09 23:56:00,299 - aqt.installer - DEBUG - installer 9964 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:56:02,557 - aqt.helper - DEBUG - helper 9964 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:56:02,558 - aqt.helper - INFO - helper 9964 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:56:03,543 - aqt.helper - DEBUG - helper 13540 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z
+2026-08-09 23:56:03,543 - aqt.helper - INFO - helper 13540 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:56:30,883 - aqt.installer - INFO - installer 9964 Finished installation of qttranslations-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 34.45442550
+2026-08-09 23:56:30,899 - aqt.helper - DEBUG - helper 9964 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z.sha256
+2026-08-09 23:56:32,659 - aqt.helper - INFO - helper 9964 Downloading MinGW...
+2026-08-09 23:56:32,660 - aqt.installer - DEBUG - installer 9964 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-08-09 23:56:34,760 - aqt.helper - DEBUG - helper 9964 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-08-09 23:56:34,760 - aqt.helper - INFO - helper 9964 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:56:39,933 - aqt.installer - INFO - installer 9964 Finished installation of MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z in 9.03523010
+2026-08-09 23:56:39,945 - aqt.helper - DEBUG - helper 9964 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407d3dcompiler_47-x64.7z.sha256
+2026-08-09 23:56:41,909 - aqt.helper - INFO - helper 9964 Downloading d3dcompiler_47...
+2026-08-09 23:56:41,909 - aqt.installer - DEBUG - installer 9964 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407d3dcompiler_47-x64.7z
+2026-08-09 23:56:43,722 - aqt.helper - DEBUG - helper 9964 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407d3dcompiler_47-x64.7z
+2026-08-09 23:56:43,722 - aqt.helper - INFO - helper 9964 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:56:59,614 - aqt.installer - INFO - installer 9964 Finished installation of d3dcompiler_47-x64.7z in 19.67149130
+2026-08-09 23:57:00,102 - aqt.helper - DEBUG - helper 17912 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407opengl32sw-64-mesa_11_2_2-signed_sha256.7z.sha256
+2026-08-09 23:57:01,826 - aqt.helper - INFO - helper 17912 Downloading opengl32sw...
+2026-08-09 23:57:01,826 - aqt.installer - DEBUG - installer 17912 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-08-09 23:57:05,492 - aqt.helper - DEBUG - helper 17912 Asked to redirect(302) to: https://ftp.jaist.ac.jp/pub/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_6103/qt6_6103/qt.qt6.6103.win64_mingw/6.10.3-0-202603310407opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-08-09 23:57:05,492 - aqt.helper - INFO - helper 17912 Redirected: ftp.jaist.ac.jp
+2026-08-09 23:59:14,386 - aqt.installer - INFO - installer 17912 Finished installation of opengl32sw-64-mesa_11_2_2-signed_sha256.7z in 134.28567130
+2026-08-10 00:10:30,335 - aqt.installer - INFO - installer 17588 Finished installation of qtbase-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z in 891.59775570
+2026-08-10 00:11:30,521 - aqt.installer - WARNING - installer 17272 Caught ArchiveDownloadError, terminating installer workers
+2026-08-10 00:11:30,540 - aqt.main - ERROR - installer 17272 Download of 6.10.3-0-202603310407qttools-Windows-Windows_11_24H2-Mingw-Windows-Windows_11_24H2-X86_64.7z has error: ('Connection broken: IncompleteRead(7575867 bytes read, 18991939 more expected)', IncompleteRead(7575867 bytes read, 18991939 more expected))
+2026-08-10 00:12:09,718 - aqt.main - INFO - installer 2804 aqtinstall(aqt) v3.3.0 on Python 3.12.10 [CPython MSC v.1943 64 bit (AMD64)]
+2026-08-10 00:12:09,719 - aqt.helper - DEBUG - helper 2804 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml.sha256
+2026-08-10 00:12:16,058 - aqt.helper - DEBUG - helper 17636 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z.sha256
+2026-08-10 00:12:19,444 - aqt.helper - INFO - helper 17636 Downloading qt.tools.win64_mingw1310...
+2026-08-10 00:12:19,445 - aqt.installer - DEBUG - installer 17636 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z
+2026-08-10 00:12:21,331 - aqt.helper - DEBUG - helper 17636 Asked to redirect(302) to: https://mirror.ossplanet.net/qtproject/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z
+2026-08-10 00:12:21,331 - aqt.helper - INFO - helper 17636 Redirected: mirror.ossplanet.net
+2026-08-10 00:12:47,068 - aqt.helper - WARNING - helper 17636 Connection to 'https://download.qt.io' failed. Retrying with fallback 'https://mirrors.aliyun.com/qt/'.
+2026-08-10 00:12:47,068 - aqt.installer - DEBUG - installer 17636 Download URL: https://mirrors.aliyun.com/qt/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z
+2026-08-10 00:14:18,092 - aqt.installer - INFO - installer 17636 Finished installation of mingw1310.7z in 122.03664630
+2026-08-10 00:14:18,228 - aqt.main - INFO - installer 2804 Finished installation
+2026-08-10 00:14:18,228 - aqt.main - INFO - installer 2804 Time elapsed: 128.50916830 second

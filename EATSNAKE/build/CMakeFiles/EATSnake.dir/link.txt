@@ -1,0 +1,3 @@
+E:\BuildTools\CMake\bin\cmake.exe -E rm -f CMakeFiles\EATSnake.dir/objects.a
+E:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\EATSnake.dir/objects.a @CMakeFiles\EATSnake.dir\objects1.rsp
+E:\Qt\Tools\mingw1310_64\bin\g++.exe -Wl,--whole-archive CMakeFiles\EATSnake.dir/objects.a -Wl,--no-whole-archive -o G:\GITBase\EATsnake\EATSNAKE\bin\EATSnake.exe -Wl,--out-implib,libEATSnake.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\EATSnake.dir\linkLibs.rsp
